@@ -1,0 +1,6 @@
+streamlit
+ultralytics
+face_recognition
+opencv-python 
+pillow
+numpy
